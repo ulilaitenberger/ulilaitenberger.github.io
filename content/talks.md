@@ -7,8 +7,8 @@ title: "Talks"
 
 | Date | Event |
 |---|---|
-| March 11–12 | MaCCI Annual Conference |
 | tbd | [ZEW Mannheim, Digital Economy Research Unit](https://www.zew.de/en/research-at-zew/digital-economy) (invited) |
+| March 11–12 | MaCCI Annual Conference |
 
 ---
 
