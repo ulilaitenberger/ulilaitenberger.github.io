@@ -11,6 +11,12 @@ With [Yash Babar](https://business.wisc.edu/directory/profile/yash-babar/), [Xab
 
 ---
 
+**Seller Competition and Platform Coexistence: Evidence from German Real Estate Listings**
+With [Matthias Hunold](https://www.wiwi.uni-siegen.de/amikro/team/lehrstuhlinhaber/?lang=de), [Heiko Karle](https://sites.google.com/site/heikokarleecon/), and [Jannika Schad](https://www.wiwi.uni-siegen.de/fiwi/team/wisspers/schad.html.en?lang=en). Under Review.
+<a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7857921">SSRN</a>
+
+---
+
 **Who Keeps Selling? Platform Fees and the Composition of Entrepreneurial Participation in an Online Labor Market**
 With [Estrella Gomez-Herrera](https://sites.google.com/view/estrella-gomez-herrera/home), [Frank Müller-Langer](https://www.unibw.de/home-en/appointment-of-professors/prof-frank-mueller-langer), and [Mark Tremblay](https://sites.google.com/site/markjtremblay/). Last version: November 2026. Under Review.
 
@@ -39,11 +45,6 @@ With [Casper Steehouwer](https://www.linkedin.com/in/casper-steehouwer-61b7931a9
 
 **Recommendation Diversity and Content Supply: Evidence from a Short-Video Platform**
 With [Jiaqi Zhu](https://research.tilburguniversity.edu/en/persons/jiaqi-zhu) and [Xabier Barriola Salguiero](https://www.xabierbarriola.com/).
-
----
-
-**Seller Competition and Platform Coexistence: Evidence from German Real Estate Listings**
-With [Matthias Hunold](https://www.wiwi.uni-siegen.de/amikro/team/lehrstuhlinhaber/?lang=de), [Heiko Karle](https://sites.google.com/site/heikokarleecon/), and [Jannika Schad](https://www.wiwi.uni-siegen.de/fiwi/team/wisspers/schad.html.en?lang=en).
 
 ---
 
